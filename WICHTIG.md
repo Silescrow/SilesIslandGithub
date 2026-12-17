@@ -35,6 +35,7 @@ Erdal arbeitet gleichzeitig mit **zwei Claude-Pro-Accounts** an seinen Spielen. 
 ⚠️ Das Spiel-Repo wurde am 24./25.10. nach v2.9 noch zweimal geändert („Update index.html“, ohne Beschreibung; Titel zeigt weiter „V 2.9“). Beim nächsten Update prüfen, ob die Datei in „10. Alle Versionen“ diesen Stand hat.
 
 ## Zuletzt gemacht (neueste oben)
+- **17.12.2026, 12:45 – Aufgeräumt (Wunsch von Erdal: nichts Unnötiges, nur Doppeltes und Ersetztes gelöscht, nichts für spätere Epochen):** doppelte Bilder in „01. Hauptmenü und App“ gelöscht: „Hauptmenü Hochformat Variante 2“, „Hauptmenü Querformat Variante 2“ (identisch mit dem Original) und „Cover Siles Island Hochformat“ (= Ladebildschirm.png).
 - **17.12.2026, 12:35 – „10. Alle Versionen“: nur noch die neueste Version** (Wunsch von Erdal: weniger Dateien, die letzte Version ist die wichtigste). Regel bei allen Spielen angepasst: neue Version hochladen, die vorige dort löschen.
 - **17.12.2026, 12:30 – Backup auf die einheitlichen 10 Ordner umgestellt** (bei allen Spielen gleich: 01. Hauptmenü und App · 02. Spielplan und Texte · 03. 3D Modelle · 04. Figuren · 05. Bilder und Grafiken · 06. Icons und Symbole · 07. Musik · 08. Geräusche und Stimmen · 09. Alt und Reserve · 10. Alle Versionen). Dateien nur verschoben (und einige Namen mit echten Umlauten), nichts gelöscht; README-Ordnertabelle neu. Am Spiel nichts geändert.
 - **17.12.2026** – WICHTIG.md angelegt (gemeinsame Regeln für beide Accounts). Am Spiel nichts geändert.

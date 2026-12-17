@@ -1,0 +1,40 @@
+# WICHTIG – Siles Island
+
+Diese Datei liest jeder Claude-Account **vor jeder Arbeit** an Siles Island – und trägt danach unter „Zuletzt gemacht“ ein, was er gemacht hat.
+
+## Regeln für BEIDE Claude-Accounts (gilt für alle Spiele von Erdal / GitHub „Silescrow“)
+Erdal arbeitet gleichzeitig mit **zwei Claude-Pro-Accounts** an seinen Spielen. Ihr arbeitet zusammen – diese Datei ist euer gemeinsames Gedächtnis. Mit Erdal immer **Deutsch** reden.
+
+**Aufbau – jedes Spiel hat zwei Repos (Siles Empire zusätzlich eine PC-Fassung):**
+- **Spiel-Repo** (Name + „Github“, z. B. SilesmonGithub): Version zum Spielen über GitHub Pages `https://silescrow.github.io/[Repo-Name]/`, nur die nötigen Spieldateien, Hauptdatei immer `index.html`.
+- **Backup-Repo** (nur der Name, z. B. Silesmon): alle Dateien (Bilder, 3D-Modelle, Musik, Geräusche, Texte, Vorlagen, App-Symbole) in **genau 10 Ordnern** („01. …“ bis „10. Alle Versionen“, mit Punkt, Leerzeichen und echten Umlauten, auch Unterordner; Dateinamen mit Leerzeichen statt Unterstrichen), README.md mit Übersicht, Spielplan/Texte mit allem Beschlossenen, „10. Alle Versionen“: jede neue Version kommt dazu.
+- **PC-Fassung** (nur Siles Empire: SilesEmpireDesktop): baut per GitHub Actions die Installationsdatei (Releases), nimmt das Spiel immer aus SilesEmpireGithub, Original-Modelle 1:1 in models_hd/.
+
+**Spiele:** Siles Empire (SilesEmpireGithub + Siles-Empire + SilesEmpireDesktop) · Silesmon (SilesmonGithub + Silesmon) · Silescrow Cup (SilescrowCupGithub + Silescrow-Cup) · Siles Island (SilesIslandGithub + Siles-Island). **Spiele nie mischen.**
+
+**Arbeitsweise:**
+1. Vor jeder Änderung den **neuesten Stand aller Repos des Spiels holen**, diese Datei lesen und die aktuelle Version prüfen. **Nichts überschreiben, nichts löschen, kein Force-Push.**
+2. Hat sich kurz vorher etwas geändert (vom anderen Account), **Erdal zuerst Bescheid geben**, was neu ist.
+3. Bei jedem Update die **Version einen Schritt erhöhen** (Siles Empire und Siles Island in 0,1-Schritten, Silesmon und Silescrow Cup in 0,01-Schritten – die aktuelle Version steht unten).
+4. Bei jedem Update **beide Repos** aktualisieren: Spiel im Spiel-Repo, Backup im Backup-Repo (neue Version in „10. Alle Versionen“, README und Spielplan anpassen).
+5. **Nach jeder Arbeit unten bei „Zuletzt gemacht“ eintragen** (Datum, Uhrzeit, Version, was geändert wurde, was als Nächstes kommt) – in BEIDEN Repos des Spiels die gleiche WICHTIG.md.
+6. Ein neues Spiel bekommt von Anfang an genau diesen Aufbau.
+
+---
+
+## Entwicklungsstand Siles Island (Stand 17.12.2026)
+**Aktuelle Version: V 2.9 · nächste: V 3.0** (Schritte +0.1, Dateiname „Siles Island vX.Y.html“, Version im Ladebildschirm und Hauptmenü) · Spiel: https://silescrow.github.io/SilesIslandGithub/
+
+3D-Survival-Spiel fürs Handy im Browser (eine HTML-Datei, ca. 48 MB), Vorbild ARK Survival Ascended (Name ohne „Ark“ wegen der Marke). Siles wacht auf einer Insel auf und trifft Dinos. Community: meist 12–14-jährige Jungs, Infos per WhatsApp.
+
+**Schon im Spiel:** Insel in 3D mit Siles, Grundsachen zum Überleben (Natur, Essen, Waffen/Werkzeuge, Bauteile, Einrichtung – passend zu den Backup-Ordnern), Musik, Hauptmenü; Admin-Menü mit Passwort.
+
+**Langfristiger Plan:** 30 verschiedene Dinos zähmen, Basen bauen und geschützt überleben, aufsteigen, eigener Clan, Kämpfe gegen andere Clans; später Google Play Store.
+
+⚠️ Das Spiel-Repo wurde am 24./25.10. nach v2.9 noch zweimal geändert („Update index.html“, ohne Beschreibung; Titel zeigt weiter „V 2.9“). Beim nächsten Update prüfen, ob die Datei in „10. Alle Versionen“ diesen Stand hat.
+
+## Zuletzt gemacht (neueste oben)
+- **17.12.2026** – WICHTIG.md angelegt (gemeinsame Regeln für beide Accounts). Am Spiel nichts geändert.
+- **15.12.2026** – Backup neu sortiert: 10 Ordner mit Punkt, Leerzeichen, Umlauten (z. B. „03. Waffen Werkzeuge“, „10. Alle Versionen“ – vorher „Spielversionen“), Dateinamen mit Leerzeichen; in „10. Alle Versionen“ nur Siles Island v2.9; alter Verlauf zusammengefasst.
+- **24./25.10.2026** – index.html im Spiel-Repo noch zweimal geändert (ohne Beschreibung).
+- **22.10.2026 – V 2.9:** Siles Island v2.9 online.
